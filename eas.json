@@ -1,20 +1,26 @@
 {
   "cli": {
-    "version": ">= 16.27.0",
-    "appVersionSource": "remote"
+    "version": ">= 16.27.0"
   },
   "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
-    },
     "preview": {
       "distribution": "internal",
-      "android": {"buildType": "apk"}
+      "android": {
+        "buildType": "apk"  // 👈 Esto fuerza APK
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://llkoypaywsvlwxaptyla.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxsa295cGF5d3N2bHd4YXB0eWxhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMzMzA5NjEsImV4cCI6MjA3ODkwNjk2MX0.aFxLFih5bLnfB_ZykBP8Q9Jg4tGOBeyMIqTZJ4XexlQ"
+      }
     },
-    "production": {
-      "autoIncrement": true
-    }
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"  // 👈 APK también para desarrollo
+      }
+    },
+    "production": {}
   },
   "submit": {
     "production": {}

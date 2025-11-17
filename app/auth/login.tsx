@@ -53,7 +53,7 @@ export default function LoginScreen() {
   return (
     <View style={globalStyles.container}>
       <View style={globalStyles.contentPadding}>
-        <Text style={styles.titulo}>Entrenamiento App</Text>
+        <Text style={styles.titulo}>🏋️ Trainer App 🏋️</Text>
         <Text style={styles.subtitulo}>Inicia sesión para continuar</Text>
 
         <TextInput
